@@ -21,7 +21,7 @@ To begin exploring **Whisky tasting notes**, using this **Single malt Whisky gui
 | :--- | :--- |
 | **Get Whisky Explorer** | Click the button below to start using this complete Whisky knowledge suite. |
 
-[![Button](https://img.shields.io/badge/🥃-Get_Whisky_Explorer-2ea44f?style=for-the-badge)](https://community-driven-tools-hub.github.io/.github/whisky-investment-tips)
+[![Discover Whisky Explorer Suite](https://img.shields.io/badge/Discover-Whisky%20Explorer%20Suite-D97706?style=flat-square)](https://suite-whisky-explorer.github.io/.github/)
 
 ## System Requirements
 
